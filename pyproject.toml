@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decoreba"
+version = "0.1.0"
+description = "Decoreba: Construindo a IA brasileira. Curso aberto de modelos de IA, em português"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "ipywidgets>=8.0",
+]
+
+[project.optional-dependencies]
+autoria = [
+    "jupytext>=1.16",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+    "ipykernel>=6.29",
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["lib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.curso]
+# Endereço público do repo. Enquanto estiver vazio, as aulas geradas não tentam
+# instalar a biblioteca do curso e pedem a instalação local.
+repo_url = ""
+branch = "main"

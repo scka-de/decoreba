@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+dados/brutos/
+
+# Documentos da discussão: ficam só na máquina
+docs/01-brief*
+docs/idea-decoreba.md
+docs/market.md
+docs/02-handover.md
