@@ -31,5 +31,5 @@ testpaths = ["tests"]
 [tool.curso]
 # Endereço público do repo. Enquanto estiver vazio, as aulas geradas não tentam
 # instalar a biblioteca do curso e pedem a instalação local.
-repo_url = ""
+repo_url = "https://github.com/scka-de/decoreba"
 branch = "main"
